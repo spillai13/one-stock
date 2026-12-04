@@ -136,5 +136,17 @@
   "action": "BUY",
   "stock": "GAP",
   "price": 23.28
+ },
+ {
+  "date": "2026-12-03",
+  "action": "SELL",
+  "stock": "GAP",
+  "price": 21.76
+ },
+ {
+  "date": "2026-12-04",
+  "action": "BUY",
+  "stock": "LULU",
+  "price": 104.57
  }
 ]
