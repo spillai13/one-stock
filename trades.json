@@ -148,5 +148,17 @@
   "action": "BUY",
   "stock": "LULU",
   "price": 104.57
+ },
+ {
+  "date": "2026-12-07",
+  "action": "SELL",
+  "stock": "LULU",
+  "price": 96.89
+ },
+ {
+  "date": "2026-12-08",
+  "action": "BUY",
+  "stock": "MKC",
+  "price": 49.08
  }
 ]
